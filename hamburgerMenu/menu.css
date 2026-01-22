@@ -1,0 +1,45 @@
+.container {
+    background-color: white;
+    color: white;
+    margin: 0;
+    padding: 0;
+
+
+}
+
+.nav {
+    padding: 15px;
+    box-sizing: border-box;
+    background-color: lightcoral;
+    width: 380px;
+    height: 450px;
+    font-size: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.hamburger {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 45px;
+}
+
+.nav-box {
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+
+img {
+    width: 20px;
+}
+
+
+
+.close {
+    margin-left: 150px;
+}

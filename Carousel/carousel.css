@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    vertical-align: middle;
+    justify-content: center;
+    flex-direction: column;
+    align-content: center;
+    background-color: #233D4D;
+    color: #F5FBE6;
+}
+
+.button-container button {
+    background-color: #233D4D;
+    border: 1px solid transparent;
+}
+
+.button-container button:hover {
+    border: 1px solid #629FAD;
+}
+
+
+.Reviews {
+    border: 2px solid #629FAD;
+    display: flex;
+    height: 600px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    row-gap: 40px;
+    width: 650px;
+}
+
+
+.inside-container {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+.inside-container h3 {
+    color: #629FAD;
+}
+
+
+.surprise {
+    height: 40px;
+    border-radius: 8px;
+    border: 2px solid transparent;
+    width: 140px;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.surprise:hover {
+    background-color: #629FAD;
+}
+
+.Reviews img {
+    border-radius: 50%;
+}
